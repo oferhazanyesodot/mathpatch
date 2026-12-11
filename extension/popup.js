@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
-  $('version').textContent = 'גרסה ' + chrome.runtime.getManifest().version;
+  $('version').textContent = 'v' + chrome.runtime.getManifest().version;
 
   let tabId = null;
   let page = null; // state from bridge.js, null when this tab is not a quiz page

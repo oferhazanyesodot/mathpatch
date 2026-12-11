@@ -69,3 +69,7 @@ npm run store-images   # store/screenshot-*.png, promo tile
 4. להעלות את הגרסה ב־`extension/manifest.json`, להריץ `npm run build` ולהעלות את ה־zip.
 
 אל תכניסו לריפו טקסט שאלות אמיתי מהקורס. הוא שייך למכללה.
+
+---
+
+<p align="center">Made With ❤️ By OferLH</p>
