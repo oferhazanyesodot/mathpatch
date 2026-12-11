@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>Quiz Math Fix</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body data-state="idle">
+  <section class="card">
+    <div class="top">
+      <img src="icons/icon48.png" alt="" width="30" height="30">
+      <b>Quiz Math Fix</b>
+      <label class="power" title="תיקון נוסחאות">
+        <input type="checkbox" id="enabled" role="switch" aria-label="תיקון נוסחאות">
+        <span class="track"><span class="knob"></span></span>
+      </label>
+    </div>
+    <p class="status"><span class="num" id="num"></span><span id="what"></span></p>
+    <a class="moodle" href="https://moodle.colman.ac.il/" target="_blank" rel="noopener">מעבר למודל ←</a>
+  </section>
+
+  <button class="report" id="report">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg></span>
+    <span class="txt">משהו עדיין שבור? דווחו לנו</span>
+    <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+  </button>
+
+  <footer>
+    <span id="version"></span>
+    <a href="https://github.com/oferhazanyesodot/quiz-math-fix" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+name: נוסחה שבורה / Broken formula
+description: נוסחה שעדיין מוצגת לא נכון עם התוסף. נפתח אוטומטית מכפתור הדיווח בתוסף.
+title: "נוסחה שבורה"
+labels: ["broken-formula"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        הכי קל לדווח מתוך התוסף: לוחצים על האייקון ← "משהו עדיין שבור?" ← בוחרים את הנוסחה בעמוד. כל השדות כאן יתמלאו לבד.
+        לפני השליחה בדקו שאין בשדה ה־HTML שום פרט אישי.
+  - type: textarea
+    id: what
+    attributes:
+      label: מה לא נראה נכון?
+      placeholder: למשל, הנוסחה בתשובה ב׳ מופיעה כקוד
+  - type: textarea
+    id: html
+    attributes:
+      label: HTML מקורי
+      description: ה־HTML של החלק השבור כמו שהמודל שלח אותו, לפני התיקונים של התוסף. מילים בעברית מוחלפות ב־א.
+      render: html
+    validations:
+      required: true
+  - type: textarea
+    id: fixed
+    attributes:
+      label: מה התוסף הציג
+      description: הנוסחאות (TeX) שהתוסף יצר בחלק הזה.
+      render: tex
+  - type: input
+    id: page
+    attributes:
+      label: עמוד
+      description: הנתיב בלבד, בלי מזהי ניסיון.
+  - type: input
+    id: env
+    attributes:
+      label: גרסאות

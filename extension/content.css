@@ -1,0 +1,41 @@
+/* Quiz Math Fix - formulas read left-to-right inside Hebrew/Arabic pages */
+.que .MathJax,
+.que .qmf-math:not(.qmf-display),
+.que mjx-container:not([display="true"]),
+.que mjx-container > mjx-math {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* long formulas scroll instead of spilling out of the question box */
+.que .MathJax_Display,
+.que mjx-container[display="true"],
+.que .qmf-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.que .qmf-display { display: block; }
+
+/* answer options: align formulas with the radio button instead of centering them */
+.que .answer .MathJax_Display,
+.que .answer mjx-container[display="true"] {
+  text-align: start !important;
+  margin: 0.2em 0 !important;
+}
+[dir="rtl"] .que .answer .MathJax_Display,
+[dir="rtl"] .que .answer mjx-container[display="true"] {
+  text-align: right !important;
+}
+
+/* report picker */
+.qmf-pick-target {
+  outline: 2px solid #455cdb !important;
+  outline-offset: 2px !important;
+  border-radius: 4px;
+  background: rgba(69, 92, 219, 0.08) !important;
+  cursor: crosshair !important;
+}
+/* "show original": the raw text reads in its own direction, like before */
+.que .qmf-orig { unicode-bidi: normal; }
