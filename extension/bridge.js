@@ -1,5 +1,5 @@
 /*
- * Quiz Math Fix - the extension side of the page (isolated world).
+ * MathPatch - the extension side of the page (isolated world).
  *
  * content.js runs in the page's MAIN world, where chrome.* APIs don't exist.
  * This script relays to it, through events on document:
@@ -13,7 +13,7 @@
   if (window.__qmfBridge) return;
   window.__qmfBridge = true;
 
-  const REPO = 'https://github.com/oferhazanyesodot/quiz-math-fix';
+  const REPO = 'https://github.com/oferhazanyesodot/mathpatch';
   const MAX_URL = 7500; // GitHub refuses much longer prefilled issue URLs
   const root = document.documentElement;
   const VERSION = chrome.runtime.getManifest().version;
@@ -261,7 +261,7 @@
       html,
       fixed: snap.fixed && snap.fixed.length ? snap.fixed.join('\n') : '(התוסף לא שינה כלום בחלק הזה)',
       page: snap.path + (snap.qtype ? ' · ' + snap.qtype : ''),
-      env: `Quiz Math Fix ${VERSION} · MathJax ${snap.mathjax || '?'} · Chrome ${chromeVersion()}`,
+      env: `MathPatch ${VERSION} · MathJax ${snap.mathjax || '?'} · Chrome ${chromeVersion()}`,
     });
     return `${REPO}/issues/new?${q}`;
   }
@@ -269,7 +269,7 @@
   function openReport(el) {
     const snap = takeSnapshot(el);
     if (!snap || snap.error) {
-      alert('Quiz Math Fix: לא הצלחתי לקרוא את החלק הזה. נסו לבחור אזור גדול יותר.');
+      alert('MathPatch: לא הצלחתי לקרוא את החלק הזה. נסו לבחור אזור גדול יותר.');
       return;
     }
     const sr = ui();

@@ -309,13 +309,13 @@ async function settle(p, fx) {
           p.locator('qmf-ui #qmf-open').click(),
         ]);
         const u = new URL(req.url());
-        if (u.origin + u.pathname !== 'https://github.com/oferhazanyesodot/quiz-math-fix/issues/new') problems.push('opened ' + req.url());
+        if (u.origin + u.pathname !== 'https://github.com/oferhazanyesodot/mathpatch/issues/new') problems.push('opened ' + req.url());
         const q = u.searchParams;
         if (q.get('template') !== 'broken-formula.yml') problems.push('no issue template');
         if (!(q.get('html') || '').includes('\\vee')) problems.push('issue html lacks the formula');
         if (q.get('what') !== 'הנוסחה בתשובה ב׳ מופיעה כקוד') problems.push('issue lacks the description');
         if (!/^\/mod\/quiz\/review\.php/.test(q.get('page') || '') || /attempt=/.test(req.url())) problems.push('page field: ' + q.get('page'));
-        if (!/Quiz Math Fix \d/.test(q.get('env') || '')) problems.push('env field: ' + q.get('env'));
+        if (!/MathPatch \d/.test(q.get('env') || '')) problems.push('env field: ' + q.get('env'));
         for (const pg of ctx.pages()) if (pg !== p && pg !== popup) await pg.close();
         if (await p.locator('qmf-ui .sheet').count()) problems.push('dialog still open after opening GitHub');
         return problems;

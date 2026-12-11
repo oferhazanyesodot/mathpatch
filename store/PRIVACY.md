@@ -1,8 +1,8 @@
-# Quiz Math Fix – Privacy Policy
+# MathPatch – Privacy Policy
 
 _Last updated: December 2026_
 
-Quiz Math Fix does not collect, sell or share any personal data, and it never sends anything anywhere by itself.
+MathPatch does not collect, sell or share any personal data, and it never sends anything anywhere by itself.
 
 ## What it does
 
@@ -32,4 +32,4 @@ It has no access to any other website, your browsing history or your tabs.
 
 ## Contact
 
-Open an issue at https://github.com/oferhazanyesodot/quiz-math-fix/issues
+Open an issue at https://github.com/oferhazanyesodot/mathpatch/issues

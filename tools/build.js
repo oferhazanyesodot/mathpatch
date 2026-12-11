@@ -1,4 +1,4 @@
-// Packs extension/ into dist/quiz-math-fix-<version>.zip for the Chrome Web Store.
+// Packs extension/ into dist/mathpatch-<version>.zip for the Chrome Web Store.
 // Checks the manifest first and refuses to pack anything that is not part of the extension.
 const fs = require('fs');
 const path = require('path');
@@ -37,7 +37,7 @@ files.filter((f) => !allowed.has(f)).forEach((f) => problems.push('unexpected fi
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 
 fs.mkdirSync(path.join(ROOT, 'dist'), { recursive: true });
-const out = path.join(ROOT, 'dist', `quiz-math-fix-${m.version}.zip`);
+const out = path.join(ROOT, 'dist', `mathpatch-${m.version}.zip`);
 if (fs.existsSync(out)) fs.unlinkSync(out);
 execFileSync('zip', ['-X', '-q', out, ...files], { cwd: EXT });
 console.log(`${path.relative(ROOT, out)}  (${files.length} files, ${fs.statSync(out).size} bytes)`);

@@ -1,4 +1,4 @@
-# Quiz Math Fix: notes for agents
+# MathPatch: notes for agents
 
 Chrome extension (MV3) that repairs broken LaTeX on Colman Moodle quiz pages. Read README.md for how the fixer works.
 
@@ -27,5 +27,5 @@ Issues come from the extension's report button and use `.github/ISSUE_TEMPLATE/b
 
 - Never add network requests, remote code, analytics or new permissions without asking: the store listing and PRIVACY.md promise none.
 - Never change answers or form controls. Edits must not cross form controls, `code`/`pre`, or rendered formulas.
-- `npm run build` packs `dist/quiz-math-fix-<version>.zip` for the Chrome Web Store, and refuses any file outside the manifest.
+- `npm run build` packs `dist/mathpatch-<version>.zip` for the Chrome Web Store, and refuses any file outside the manifest.
 - `node tools/popup-shots.js` renders the popup in every state to `test/out/` for checking the design.

@@ -1,5 +1,5 @@
 /*
- * Quiz Math Fix - repairs broken LaTeX rendering in Moodle quiz pages.
+ * MathPatch - repairs broken LaTeX rendering in Moodle quiz pages.
  *
  * Runs in the page's MAIN world because it has to call the page's own MathJax.
  * It only touches text inside quiz questions (.que), never form controls, and

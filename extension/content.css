@@ -1,4 +1,4 @@
-/* Quiz Math Fix - formulas read left-to-right inside Hebrew/Arabic pages */
+/* MathPatch - formulas read left-to-right inside Hebrew/Arabic pages */
 .que .MathJax,
 .que .qmf-math:not(.qmf-display),
 .que mjx-container:not([display="true"]),

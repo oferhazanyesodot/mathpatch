@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Quiz Math Fix",
-  "short_name": "Quiz Math Fix",
+  "name": "MathPatch",
+  "short_name": "MathPatch",
   "version": "2.1.0",
   "description": "Fixes broken math (LaTeX) in Colman Moodle quizzes: raw code, stray symbols and reversed formulas.",
-  "homepage_url": "https://github.com/oferhazanyesodot/quiz-math-fix",
+  "homepage_url": "https://github.com/oferhazanyesodot/mathpatch",
   "minimum_chrome_version": "111",
   "permissions": ["storage"],
   "icons": {
@@ -14,7 +14,7 @@
     "128": "icons/icon128.png"
   },
   "action": {
-    "default_title": "Quiz Math Fix",
+    "default_title": "MathPatch",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

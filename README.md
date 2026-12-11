@@ -1,10 +1,10 @@
-# Quiz Math Fix
+# MathPatch
 
 תוסף Chrome שמתקן נוסחאות LaTeX שבורות בשאלונים של מודל המכללה למינהל.
 
 - מתקן אוטומטית: קוד LaTeX גולמי, סימנים מיותרים כמו `\(` ו־`$$`, שאריות HTML, הוכחות שנכתבו על כמה שורות, ונוסחאות הפוכות בגלל העברית.
 - מתג אחד בחלון של התוסף: כבוי מציג את השאלון בדיוק כמו שהמודל שלח אותו.
-- **משהו עדיין שבור?** לוחצים על האייקון ← "משהו עדיין שבור?" ← בוחרים את הנוסחה בעמוד. נפתח [דיווח ב־GitHub](https://github.com/oferhazanyesodot/quiz-math-fix/issues/new?template=broken-formula.yml) עם ה־HTML המקורי של החלק השבור, בלי פרטים אישיים, תשובות או ציונים, והמילים בעברית מוסתרות.
+- **משהו עדיין שבור?** לוחצים על האייקון ← "משהו עדיין שבור?" ← בוחרים את הנוסחה בעמוד. נפתח [דיווח ב־GitHub](https://github.com/oferhazanyesodot/mathpatch/issues/new?template=broken-formula.yml) עם ה־HTML המקורי של החלק השבור, בלי פרטים אישיים, תשובות או ציונים, והמילים בעברית מוסתרות.
 
 [מדיניות פרטיות](PRIVACY.md)
 
@@ -38,7 +38,7 @@ CLAUDE.md         הוראות לסוכנים שמתקנים דיווחים
 npm install
 npm test               # 11 מקרים × MathJax 2 ו־3, ובדיקות לחלון ולדיווח
 npm run test:shots     # אותו דבר + צילומי מסך ל־test/out/
-npm run build          # בדיקות ואז dist/quiz-math-fix-<version>.zip
+npm run build          # בדיקות ואז dist/mathpatch-<version>.zip
 npm run store-images   # store/screenshot-*.png, promo tile
 ```
 

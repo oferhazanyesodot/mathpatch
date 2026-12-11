@@ -1,10 +1,10 @@
-# Chrome Web Store – Quiz Math Fix
+# Chrome Web Store – MathPatch
 
 Everything the Developer Dashboard asks for, ready to paste.
 
 ## Store listing
 
-**Name:** Quiz Math Fix
+**Name:** MathPatch
 
 **Summary** (132 chars max, same as the manifest description):
 Fixes broken math (LaTeX) in Colman Moodle quizzes: raw code, stray symbols and reversed formulas.
@@ -16,7 +16,7 @@ Fixes broken math (LaTeX) in Colman Moodle quizzes: raw code, stray symbols and 
 
 שאלונים במודל של המכללה למינהל מציגים לפעמים נוסחאות שבורות: קוד LaTeX גולמי כמו `\wedge` ו־`$$`, סימנים מיותרים כמו `\(` ו־`\)`, נוסחאות שמתפרקות לכמה שורות או מתהפכות בגלל הכיווניות של העברית.
 
-Quiz Math Fix מתקן את זה אוטומטית בכל עמוד שאלון:
+MathPatch מתקן את זה אוטומטית בכל עמוד שאלון:
 • מציג כנוסחאות קוד LaTeX שלא עבר עיבוד, כולל קוד שנכתב בתוך משפט בעברית בלי סימוני נוסחה
 • מסיר סימנים ושאריות HTML מיותרים שנשארו ליד נוסחאות
 • מתקן שגיאות נפוצות, כמו `\` חסר לפני `left`
@@ -33,7 +33,7 @@ Quiz Math Fix מתקן את זה אוטומטית בכל עמוד שאלון:
 
 Moodle quizzes at Colman sometimes show broken math: raw LaTeX like `\wedge` and `$$`, stray `\(` `\)` symbols, formulas split over several lines or reversed by right-to-left text.
 
-Quiz Math Fix repairs this automatically on quiz pages:
+MathPatch repairs this automatically on quiz pages:
 • Renders LaTeX that was never typeset, including TeX typed inside Hebrew sentences with no delimiters
 • Removes leftover delimiters and HTML residue next to formulas
 • Fixes common authoring slips such as a missing backslash before "left"
@@ -69,7 +69,7 @@ Remembers one setting: whether automatic fixing is on.
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL:** https://github.com/oferhazanyesodot/quiz-math-fix/blob/main/PRIVACY.md
+**Privacy policy URL:** https://github.com/oferhazanyesodot/mathpatch/blob/main/PRIVACY.md
 
 ## Notes for review
 

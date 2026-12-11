@@ -9,7 +9,7 @@ const { page } = require('../test/page');
 const ROOT = path.resolve(__dirname, '..');
 const EXT = path.join(ROOT, 'extension');
 const OUT = path.join(ROOT, 'store');
-const CHROME = process.env.CHROME || '/usr/bin/google-chrome';
+const CHROME = require('../test/chrome').findChrome();
 const eq = (inner) => `<span class="filter_mathjaxloader_equation">${inner}</span>`;
 const opt = (i, html) => `<div><input type="radio" name="d" ${i === 0 ? 'checked' : ''}><div class="d-flex"><span>${'אבגד'[i]}. </span><div class="flex-fill">${html}</div></div></div>`;
 
@@ -63,7 +63,7 @@ async function shoot(env, html, file) {
 
 const frame = (title, sub, before, after) => `<!DOCTYPE html><html dir="rtl" lang="he"><head><meta charset="utf-8"><style>
   * { box-sizing: border-box; }
-  body { margin: 0; width: 1280px; height: 800px; font-family: "DejaVu Sans", sans-serif; background: linear-gradient(160deg, #eef1fb, #dfe5f7); display: flex; flex-direction: column; align-items: center; }
+  body { margin: 0; width: 1280px; height: 800px; font-family: "DejaVu Sans", sans-serif; background: #f5f6fb; display: flex; flex-direction: column; align-items: center; }
   h1 { margin: 34px 0 6px; font-size: 36px; color: #1f2a5c; }
   .sub { color: #4a5278; font-size: 19px; margin-bottom: 22px; }
   .cols { display: flex; gap: 28px; }
@@ -91,7 +91,7 @@ const frame = (title, sub, before, after) => `<!DOCTYPE html><html dir="rtl" lan
   const b = await chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
   const p = await b.newPage({ viewport: { width: 1280, height: 800 } });
   const shots = [
-    ['question', 'נוסחאות שבורות בשאלון? Quiz Math Fix מתקן אותן', 'קוד LaTeX גולמי, סימנים מיותרים ונוסחאות הפוכות – מוצגים כמו שצריך'],
+    ['question', 'נוסחאות שבורות בשאלון? MathPatch מתקן אותן', 'קוד LaTeX גולמי, סימנים מיותרים ונוסחאות הפוכות – מוצגים כמו שצריך'],
     ['feedback', 'גם ההסברים אחרי ההגשה', 'LaTeX שנכתב בלי סימוני נוסחה מזוהה בתוך הטקסט העברי'],
   ];
   for (let i = 0; i < shots.length; i++) {
@@ -106,9 +106,9 @@ const frame = (title, sub, before, after) => `<!DOCTYPE html><html dir="rtl" lan
   const tile = path.join(tmp, 'tile.html');
   fs.copyFileSync(path.join(EXT, 'icons/icon128.png'), path.join(tmp, 'icon128.png'));
   fs.writeFileSync(tile, `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-    body { margin: 0; width: 440px; height: 280px; background: linear-gradient(150deg, #4a5fdc, #2b3a9e); display: flex; align-items: center; justify-content: center; gap: 22px; font-family: "DejaVu Sans", sans-serif; color: #fff; }
+    body { margin: 0; width: 440px; height: 280px; background-color: #3d50cf; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 14px 14px; display: flex; align-items: center; justify-content: center; gap: 22px; font-family: "DejaVu Sans", sans-serif; color: #fff; }
     img { width: 112px; height: 112px; } h1 { margin: 0; font-size: 34px; } p { margin: 6px 0 0; font-size: 16px; opacity: .9; }
-  </style></head><body><img src="icon128.png"><div><h1>Quiz Math Fix</h1><p>Readable math in Moodle quizzes</p></div></body></html>`);
+  </style></head><body><img src="icon128.png"><div><h1>MathPatch</h1><p>Readable math in Moodle quizzes</p></div></body></html>`);
   await p.setViewportSize({ width: 440, height: 280 });
   await p.goto('file://' + tile);
   await p.screenshot({ path: path.join(OUT, 'promo-small-440x280.png') });

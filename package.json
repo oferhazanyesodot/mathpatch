@@ -1,5 +1,5 @@
 {
-  "name": "quiz-math-fix",
+  "name": "mathpatch",
   "version": "2.1.0",
   "private": true,
   "description": "Chrome extension that repairs broken LaTeX rendering in Colman Moodle quizzes",
