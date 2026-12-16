@@ -53,6 +53,12 @@ npm run store-images   # store/screenshot-*.png and the promo tile
 
 The tests need Chrome for Testing or Chromium: regular Chrome 137+ ignores `--load-extension`. They find Playwright's Chromium on their own (`npx playwright-core install chromium`), or set a path with `CHROME=/path/to/chrome npm test`.
 
+## Publishing to the Chrome Web Store
+
+Bump `"version"` in `extension/manifest.json` and push (or merge) to `main`. The [Publish workflow](.github/workflows/publish.yml) builds `dist/mathpatch-<version>.zip`, uploads it to the Chrome Web Store, submits it for review, then tags `v<version>` and makes a GitHub Release. Pushes that don't change the version publish nothing.
+
+Google sign-in is keyless (Workload Identity Federation, service account `cws-publisher` in the "Chrome Web Store publishing" Google Cloud project; only this account's repos, on `main`, can use it). The repository variables `GCP_WORKLOAD_IDENTITY_PROVIDER`, `GCP_SERVICE_ACCOUNT`, `CWS_PUBLISHER_ID` and `CWS_EXTENSION_ID` hold the IDs; there are no secrets. Store listing text and images are still edited in the dashboard.
+
 ## How it works
 
 1. Waits for Moodle's MathJax (version 2 or 3) to load, and gives Moodle's filter a second to finish.
